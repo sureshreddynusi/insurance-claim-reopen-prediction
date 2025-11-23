@@ -1,0 +1,4 @@
+data_path: gs://your-bucket/raw/pensions_protection_claims.xlsx
+model_path: gs://your-bucket/models/model.pkl
+features_path: gs://your-bucket/features/features.csv
+target_column: Reopened

@@ -1,0 +1,9 @@
+data_path: data/01-raw/pensions_protection_claims.xlsx
+data_path_new: data/01-raw/pensions_protection_claims_new.csv
+model_path: data/03-models/model.pkl
+features_path: data/02-features/features.csv
+target_column: Reopened
+training:
+  test_size: 0.2
+  random_state: 42
+  tfidf_max_features: 300
